@@ -21,7 +21,7 @@ if(option=="add"){
     let total;
     if(desc==-1 || amount==-1){
         description=args[1];
-        total=args[2];
+        total=Number(args[2]);
     }
     else {
          description=args[desc+1];
